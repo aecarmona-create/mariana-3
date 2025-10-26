@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta para ti 💌</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background: linear-gradient(135deg, #ffdde1, #ee9ca7, #ffdde1);
+      text-align: center;
+      padding: 20px;
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    h1 {
+      color: #d6336c;
+      font-size: 28px;
+      margin-bottom: 20px;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    #carta {
+      display: none;
+      margin-top: 20px;
+      padding: 25px;
+      background: #fff0f5;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      max-width: 600px;
+      text-align: left;
+      color: #5a2a5a;
+      line-height: 1.6;
+      font-size: 18px;
+      position: relative;
+    }
+    #carta::before {
+      content: "💖";
+      font-size: 40px;
+      position: absolute;
+      top: -20px;
+      right: -20px;
+    }
+    img {
+      width: 90%;
+      border-radius: 14px;
+      margin: 15px 0;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    button {
+      padding: 14px 22px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: #ff4d88;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: 0.2s;
+    }
+    button:hover {
+      background: #e6005c;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>💌 Tengo algo muy especial para ti 💌</h1>
+  <button onclick="mostrarCarta()">Comenzar</button>
+
+  <div id="carta">
+    <h2>Mi carta para ti 💕</h2>
+    <p>
+      Como estás bonita, se que ya no te he hecho cartitas, pero esta es una que hice con todo mi corazón,
+      solo para recordarte lo mucho que te amo, lo mucho que quiero estar para siempre a tu lado, se que a veces tienes tus dudas o sobrepiensas, pero te lo diría las veces que fuera necesario, yo no me voy a ir nunca de aqui, yo ya gane en esta vida, al tenerte para mí.­ ­­­ ­ ­ ­ ­­ ­ ­
+      Te dejo nuestra primer fotito que nos tomamos ❤️.
+    </p>
+
+    <!-- FOTO DE ARRIBA -->
+  <div style="text-align: center;">
+    <img src="1.jpeg" alt="Nuestra foto">
+  </div>
+    <p>
+      Me enamore de ti nena, mi niña tan bella, con esos ojos que no puedo dejar de ver, con esa sonrisa tan brillante que me alegra todos los dias, ese corazón que vale oro, ese humor y esa personalidad que me hacen amarte y amarte más cada día.
+      Como decirte que te quiero para toda la vida 💕.
+    </p>
+
+
+    <!-- FOTO DE ABAJO -->
+  <div style="text-align: center;">
+    <img src="2.jpeg" alt="Otra foto especial">
+  </div>
+    <p>
+      Me encanta pasar tiempo contigo, me encanta verte sin que te des cuenta, me encanta besarte cuando menos lo esperas. Un beso tuyo resuelve mis problemas, solo me queda agradecerte por encontrarte cuando mas lo necesite, por abrazarme cuando estoy
+      sentido, tu no eres una en un millón, tu eres una en todo el universo ❤️.
+    </p>
+
+
+    <!-- FOTO DE ABAJO -->
+  <div style="text-align: center;">
+    <img src="4.jpeg" alt="Otra foto especial">
+  </div>
+    <p>
+      Quiero quedarme contigo hermosa, quiero que seas lo mas feliz que puedas, solo te veo a ti preciosa, tu eres la niña que me enamoró, que me deja sin palabras, te mereces una vida con pura felicidad, eres tan noble, tan linda, tan gentil,
+      tan trabajadora, que te tengo que dar todo lo que mereces y más, yo se lo mucho que vales y por eso jamás te voy a dejar 💕.
+    </p>
+
+
+    <!-- FOTO DE ABAJO -->
+  <div style="text-align: center;">
+    <img src="5.jpeg" alt="Otra foto especial">
+  </div>
+    <p>
+      No hay palabras para expresar todo lo que que me haces sentir, todo lo bonito que haces por mi, como me encanta verte todos los días en la mañana y por la noche las llamadas, todo es perfecto contigo, se que eres esa niña, no solo por que lo sé,
+      si no por que también lo siento ❤️, 
+    </p>
+
+
+
+    <!-- FOTO DE ABAJO -->
+  <div style="text-align: center;">
+    <img src="3.jpeg" alt="Otra foto especial">
+  </div>
+    <p>
+      Una pequeña carta, para una preciosa princesa que se merece toda la vida.
+       Te Amo 💕. -Emiliano 
+    </p>
+  </div>
+
+  <!-- 🎶 Tu música -->
+  <audio id="musica" src="brillas.mp3" loop></audio>
+
+  <script>
+    function mostrarCarta() {
+      document.getElementById("carta").style.display = "block";
+      const musica = document.getElementById("musica");
+      musica.play().catch(error => {
+        console.log("Error al reproducir música:", error);
+      });
+    }
+  </script>
+</body>
+</html>
